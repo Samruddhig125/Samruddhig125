@@ -39,7 +39,7 @@ Pandas • NumPy • SQL • Analytics • Visualization
 **MIT World Peace University (MIT-WPU)**  
 B.Tech Computer Science Engineering *(AI & Data Science)*  
 📅 Aug 2022 – July 2026  
-📈 CGPA: **8.17 / 10**
+📈 CGPA: **8.19 / 10**
 
 
 
